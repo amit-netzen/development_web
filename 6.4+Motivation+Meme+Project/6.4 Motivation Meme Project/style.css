@@ -1,0 +1,10 @@
+html{
+    background-color: black;
+    color: white;
+}
+.container{
+    margin: 20px auto;
+    border: 5px solid white;
+    border: 5px solid white;
+  width: 100%
+}
